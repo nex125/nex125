@@ -10,7 +10,7 @@ I’m a **Senior Java Developer** focused on **full-stack product development**.
 
 ## Things I’ve built
 
-- **[Sperada](https://sperada.app/)** — A web platform for tracking ad spend and subscriptions, built by refactoring Marketing Analysis.
+- **[Sperada](https://sperada.app/)** — A web platform for tracking ad spend and subscriptions.
 - **[Seatmap](https://github.com/nex125/seatmap)** — A React toolkit that uses spatial indexing to render and edit large seating charts.
 - **[Marketing Analysis](https://github.com/nex125/performance-analysis-skill)** — An AI agent skill that generates HTML campaign reports from Adjust data.
 
