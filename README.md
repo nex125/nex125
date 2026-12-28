@@ -1,6 +1,6 @@
 # Hi, I’m Ilya 👋
 
-I’m a **Senior Java Developer** focused on **full-stack product development**. I take new products from prototype to launch and improve the architecture and usability of existing applications.
+I’m a **Senior Software Engineer** focused on **full-stack product development**. I take new products from prototype to launch and improve the architecture and usability of existing applications.
 
 [LinkedIn](https://www.linkedin.com/in/nex22/) · [Email](mailto:ilya.karzhenka@gmail.com) · [Telegram](https://t.me/nex22)
 
